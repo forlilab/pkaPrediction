@@ -79,7 +79,7 @@ def convert_single_sites_allrxns(mol):
                                      "direction": "lose_h", 
                                      "protonated_atom": changed_atom, 
                                      "rxn_1hot_encoding": conjugator._one_hot(size, i)})
-    
+    print(reacted_mols)
     return reacted_mols
 
 
